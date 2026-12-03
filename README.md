@@ -1,33 +1,13 @@
-# A Decision Receipt for AI Agents
+# TRM Agentic Innovation Studio
 
-When an AI agent makes or recommends a decision that affects someone, give that person a short record they can save and use. Explain what happened without exposing other people’s data or pretending to know what the system cannot explain.
+An independent project exploring practical methods for AI agents. This public repository shares reusable templates that help people understand what an agent did, what shaped its decision, and when a person can review it.
 
-## Copyable template
+## Pilots
 
-Decision: What was decided, and is this final or a recommendation?
+- [A Decision Receipt for AI Agents](pilots/decision-receipt-for-ai-agents.md): a copyable, five-field template for giving someone a record of an AI decision and a route to review. [Read the original article](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-decision-receipt-for-ai-agents).
 
-Reason: What information and rules actually mattered? If the reason is not known, say so.
+## Reuse
 
-Uncertainty: What was missing or could change the decision?
+The published pilot text and template are available under [CC BY-SA 4.0](LICENSE.md). Keep the author credit, link to the original and indicate your changes when sharing an adaptation.
 
-Review: Who can reconsider it, how can the person contact them, and is there a deadline?
-
-Reference: When was the decision made, and what reference can the person quote?
-
-## Example
-
-“Your request to change a workshop date was put on the waiting list. No seats were available when we checked this morning. Availability may change. If the date is wrong or you need another option, contact the workshop team and quote W-104. A person can review your request.”
-
-## Check before shipping
-
-Can the person tell what happened, correct a mistaken input and reach someone who can reconsider the decision? Do not expose private information, make up a reason or promise a review channel that does not exist.
-
-## Reuse and attribution
-
-The text and template are available under [Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). You may reuse and adapt them, including commercially, with attribution. If you share an adaptation, use the same licence and indicate what you changed.
-
-Suggested credit: “A Decision Receipt for AI Agents”, by Jacques-Louis Kreiss / Agentic Innovation Studio, originally published on The Rebel Marketer. Link back to this page.
-
-[Original publication on The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-decision-receipt-for-ai-agents)
-
-[The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer) · [Licence notice](LICENSE.md)
+[The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer)
