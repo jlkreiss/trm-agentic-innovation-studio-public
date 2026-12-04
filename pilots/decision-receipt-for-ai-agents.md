@@ -1,6 +1,6 @@
 # A Decision Receipt for AI Agents
 
-**Agentic Innovation Studio · Field pattern 01 · Editorial revision 2 · Runnable example v1.1**
+**Agentic Innovation Studio · Field pattern 01 · Editorial revision 2 · Runnable example v1.2**
 
 ![A paper receipt with a small violet mark rests on a dark charcoal surface.](https://static.wixstatic.com/media/ff6583_03bac81cada84be1878462183cf0a23a~mv2.png)
 
@@ -18,14 +18,22 @@ What the system knows → what it can say:
 Copyable receipt: Decision and status | Verified reason | Remaining uncertainty | Verified review owner, channel and deadline if provided | Stable public reference and time.
 Filled W-104: Final waitlist decision | No seats at the check | A seat may open later | Ask the fictional workshop coordinator through the booking help desk, quote W-104-DEC-01 | Recorded 4 December 2026, 10:00 CET.
 
-Try it: Python 3.10+, standard library only. Run “python3 decision_receipt.py” then “python3 -m unittest -v test_decision_receipt”. The demo prints JSON with reference W-104-DEC-01 and status final. The five tests cover, among other things, an unmapped reason, a missing review route, and a recommendation that must stay a recommendation. The program does not check whether the outcome has really been recorded outside the supplied input, whether the contact is reachable, or whether the reference is anonymous or unique. An unrecognized uncertainty code is omitted. In production, review omissions, bind status to the system of record and keep the restricted evidence separate from the participant’s copy. If the decision changes, issue a new receipt rather than rewriting the old one.
+Try it: Python 3.10+, standard library only. Run “python3 decision_receipt.py” then “python3 -m unittest -v test_decision_receipt”. The demo prints JSON with reference W-104-DEC-01 and status final. The six tests cover, among other things, an unmapped reason, a missing review route, and a recommendation that must stay a recommendation. The program does not check whether the outcome has really been recorded outside the supplied input, whether the contact is reachable, or whether the reference is anonymous or unique. An unrecognized uncertainty code produces a generic notice; its raw content is not reproduced. In production, review omissions, bind status to the system of record and keep the restricted evidence separate from the participant’s copy. If the decision changes, issue a new receipt rather than rewriting the old one.
 
 Primary basis: NIST AI RMF Core, https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ (documentation and oversight principles, not a certificate of compliance).
 - [Existing illustrated article](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-decision-receipt-for-ai-agents)
-- [Python source](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1/decision_receipt.py)
-- [Tests](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1/test_decision_receipt.py)
-- [Instructions](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1/README.md)
-- [Standalone ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_24a5532a3849465db54c2f8a99157482.zip)
+- [Python source](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1.2/decision_receipt.py)
+- [Tests](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1.2/test_decision_receipt.py)
+- [Instructions](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1.2/README.md)
+- [Standalone ZIP v1.2](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_b2b0160e07e84c9e878ff242e39c9d9a.zip)
+
+## What v1.2 demonstrates
+
+An unmapped uncertainty now produces a generic notice without echoing raw input; known reasons and known uncertainties stay visible.
+
+Six tests, including a recorded reason paired with an unmapped uncertainty and misleading free text. The supplied decision and review route still have to be verified by the host.
+
+[Previous ZIP v1.1](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_24a5532a3849465db54c2f8a99157482.zip) · [Previous source](../examples/decision-receipt/v1/)
 
 ## Where this fits in the collection
 Permission asks whether we may act. Unknown Outcome asks whether an attempted action happened. Decision Receipt explains the recorded decision. Handoff transfers an unresolved decision. Recovery corrects an established effect.

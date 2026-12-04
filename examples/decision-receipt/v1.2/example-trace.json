@@ -1,0 +1,17 @@
+{
+  "reference": "W-104-DEC-01",
+  "decided_at": "2026-12-04T10:00:00+01:00",
+  "status": "final",
+  "decision": "Your workshop date-change request was put on the waiting list.",
+  "reasons": [
+    "No seats were available at the time of the check."
+  ],
+  "unknowns": [
+    "A seat may become available later."
+  ],
+  "review": {
+    "owner": "Workshop coordinator (fictional demo)",
+    "channel": "Workshop booking help desk (fictional demo)",
+    "deadline": "2026-12-13T17:00:00+01:00"
+  }
+}

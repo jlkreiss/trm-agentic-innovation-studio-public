@@ -1,0 +1,86 @@
+{
+  "opened": {
+    "case_id": "W-104",
+    "state": "HUMAN_REVIEW",
+    "observed": [
+      {
+        "source": "booking record",
+        "reference": "record-W-104",
+        "time": "14:00"
+      },
+      {
+        "source": "confirmation email",
+        "reference": "email-W-104",
+        "time": "16:00"
+      }
+    ],
+    "unknown": "Which time the organizer approved",
+    "paused_action": "session notice",
+    "reviewer": "workshop coordinator",
+    "fallback": "workshop lead",
+    "deadline": "2026-12-14T12:00:00+01:00",
+    "confirmed_time": null,
+    "reviewed_by": null,
+    "review_source": null,
+    "notice_sent": false
+  },
+  "fallback_to_notify": "workshop lead",
+  "unrelated_W-105_paused": false,
+  "reviewed_before_notice_approval": {
+    "case_id": "W-104",
+    "state": "TIME_CONFIRMED",
+    "observed": [
+      {
+        "source": "booking record",
+        "reference": "record-W-104",
+        "time": "14:00"
+      },
+      {
+        "source": "confirmation email",
+        "reference": "email-W-104",
+        "time": "16:00"
+      }
+    ],
+    "unknown": null,
+    "paused_action": "session notice",
+    "reviewer": "workshop coordinator",
+    "fallback": "workshop lead",
+    "deadline": "2026-12-14T12:00:00+01:00",
+    "confirmed_time": "14:00",
+    "reviewed_by": "workshop lead",
+    "review_source": "record-W-104",
+    "notice_sent": false
+  },
+  "simulated_outbox": [
+    {
+      "case_id": "W-104",
+      "confirmed_time": "14:00",
+      "delivery": "SIMULATED_ONLY"
+    }
+  ],
+  "closed": {
+    "case_id": "W-104",
+    "state": "TIME_CONFIRMED",
+    "observed": [
+      {
+        "source": "booking record",
+        "reference": "record-W-104",
+        "time": "14:00"
+      },
+      {
+        "source": "confirmation email",
+        "reference": "email-W-104",
+        "time": "16:00"
+      }
+    ],
+    "unknown": null,
+    "paused_action": null,
+    "reviewer": "workshop coordinator",
+    "fallback": "workshop lead",
+    "deadline": "2026-12-14T12:00:00+01:00",
+    "confirmed_time": "14:00",
+    "reviewed_by": "workshop lead",
+    "review_source": "record-W-104",
+    "notice_sent": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "original_receipt": {
+    "reference": "W-104:cancellation:7",
+    "booking": "W-104",
+    "action": "cancelled_in_error",
+    "notice": "sent"
+  },
+  "recovery_plan": {
+    "original_reference": "W-104:cancellation:7",
+    "booking": "W-104",
+    "expected_seat": {
+      "revision": 7,
+      "occupant": null
+    },
+    "participant": "fictional-attendee-A",
+    "action": "reinstate",
+    "correction": "Your workshop booking W-104 is restored. The earlier cancellation notice was sent in error."
+  },
+  "verified_result": {
+    "original_reference": "W-104:cancellation:7",
+    "booking_status": "restored",
+    "notice_status": "unknown",
+    "event_id": "W-104:cancellation:7:repair:8",
+    "notice_provider_reference": null
+  },
+  "remaining_action": "Reconcile delivery before attempting any resend."
+}
