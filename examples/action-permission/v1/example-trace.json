@@ -1,0 +1,18 @@
+[
+  {
+    "stage": "Prepared email",
+    "result": "Draft only: no approval"
+  },
+  {
+    "stage": "Release only",
+    "result": "VERIFIED"
+  },
+  {
+    "stage": "Email still unapproved",
+    "result": "Draft only: no approval"
+  },
+  {
+    "stage": "Simulation only",
+    "result": "RELEASE"
+  }
+]

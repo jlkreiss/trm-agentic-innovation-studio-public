@@ -1,6 +1,11 @@
 # A Decision Receipt for AI Agents
 
-[Download the Python kit (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1fd6fb7fdf3e4f0d9ea91e1e728be0dc.zip) · [Source and tests](../examples/python-v1/decision_receipt.py) · [Run instructions](../examples/python-v1/README.md)
+[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_906e7c8a9733411fb9e233f41d801dfb.zip) · [Read the full Python source](../examples/decision-receipt/v1/decision_receipt.py) · [Read the tests](../examples/decision-receipt/v1/test_decision_receipt.py) · [Run instructions](../examples/decision-receipt/v1/README.md)
+
+```sh
+python decision_receipt.py
+python -m unittest -v test_decision_receipt
+```
 
 When an AI agent makes or recommends a decision that affects someone, give that person a short record they can save and use. Explain what happened without exposing other people’s data or pretending to know what the system cannot explain.
 

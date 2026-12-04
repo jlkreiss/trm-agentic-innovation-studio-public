@@ -1,6 +1,11 @@
 # A Recovery Card for AI Agents
 
-[Download the Python kit (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1fd6fb7fdf3e4f0d9ea91e1e728be0dc.zip) · [Source and tests](../examples/python-v1/recovery_card.py) · [Run instructions](../examples/python-v1/README.md)
+[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1529fddb8b7f4a95a8c91e7dc2338ded.zip) · [Read the full Python source](../examples/recovery-card/v1/recovery_card.py) · [Read the tests](../examples/recovery-card/v1/test_recovery_card.py) · [Run instructions](../examples/recovery-card/v1/README.md)
+
+```sh
+python recovery_card.py
+python -m unittest -v test_recovery_card
+```
 
 “W‑104 was cancelled in error. Stop further notices. If the seat is still free, the coordinator can authorize reinstatement. If it has been reassigned, do not displace another participant automatically. Offer an alternative for approval. Send a correction after verifying the booking state. The original email cannot be recalled.”
 

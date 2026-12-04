@@ -1,6 +1,11 @@
 # A Human Handoff Brief for AI Agents
 
-[Download the Python kit (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1fd6fb7fdf3e4f0d9ea91e1e728be0dc.zip) · [Source and tests](../examples/python-v1/human_handoff.py) · [Run instructions](../examples/python-v1/README.md)
+[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_28e5ed92667e4f0881b8a1dc133aa058.zip) · [Read the full Python source](../examples/human-handoff/v1/human_handoff.py) · [Read the tests](../examples/human-handoff/v1/test_human_handoff.py) · [Run instructions](../examples/human-handoff/v1/README.md)
+
+```sh
+python human_handoff.py
+python -m unittest -v test_human_handoff
+```
 
 “W‑104: the booking page and the confirmation email show different times. No booking or notification has been changed. The workshop coordinator must confirm the correct session from the booking record. The agent stays paused until the coordinator records the time and approves any necessary correction.”
 
