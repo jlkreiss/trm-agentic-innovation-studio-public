@@ -68,3 +68,5 @@ The first request wins a durable local claim, then invokes the adapter. [SQLiteâ
 **Where it sits in the collection.** Permission Card authorizes the requested action. This protocol establishes whether it took effect. The Decision Receipt can explain the conclusion; the Human Handoff Brief carries unresolved cases and the evidence; the Recovery Card is for a confirmed effect that actually requires repair.
 
 **Licenses:** This article, its non-software template and designated original illustration: CC BY-SA 4.0. Source code and tests: AGPL-3.0-only. Attribution: The Rebel Marketer / Agentic Innovation Studio.
+
+[Read the illustrated article on The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/the-agent-has-no-reply-did-it-book-the-seat).
