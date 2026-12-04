@@ -1,0 +1,6 @@
+{"next": "VERIFY_WITH_PROVIDER_OR_ESCALATE; DO_NOT_RESEND", "reason": "PROVIDER_OUTCOME_UNCERTAIN", "state": "UNKNOWN"}
+{"next": "VERIFY_WITH_PROVIDER_OR_ESCALATE; DO_NOT_RESEND", "reason": "NO_POSITIVE_EVIDENCE", "state": "UNKNOWN"}
+{"receipt": "booking-f2dbde1b8bb80f6ec003", "state": "CONFIRMED"}
+{"provider_bookings": 1}
+{"next": "VERIFY_WITH_PROVIDER_OR_ESCALATE; DO_NOT_RESEND", "reason": "MISSING_OR_MISMATCHED_EVIDENCE", "state": "UNKNOWN"}
+{"provider_bookings": 0}
