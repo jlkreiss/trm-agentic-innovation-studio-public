@@ -1,42 +1,34 @@
 # A Decision Receipt for AI Agents
 
-[Download this card (ZIP, v1.1)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_24a5532a3849465db54c2f8a99157482.zip) · [Read the full Python source](../examples/decision-receipt/v1/decision_receipt.py) · [Read the tests](../examples/decision-receipt/v1/test_decision_receipt.py) · [Run instructions](../examples/decision-receipt/v1/README.md)
+**Agentic Innovation Studio · Field pattern 01 · Editorial revision 2 · Runnable example v1.1**
 
-```sh
-python decision_receipt.py
-python -m unittest -v test_decision_receipt
-```
+![A paper receipt with a small violet mark rests on a dark charcoal surface.](https://static.wixstatic.com/media/ff6583_03bac81cada84be1878462183cf0a23a~mv2.png)
 
-When an AI agent makes or recommends a decision that affects someone, give that person a short record they can save and use. Explain what happened without exposing other people’s data or pretending to know what the system cannot explain.
 
-## Copyable template
+The workshop agent checks whether it can move a participant’s reservation. The booking system shows no free seats. The agent recommends the waiting list, but the coordinator hasn’t recorded a decision. The participant gets a message anyway: “You’ve been waitlisted. Contact support to appeal.” The recommendation was real; the waitlist decision and appeal route were not established. The person might stop looking for alternatives because of a status the agent invented.
 
-Decision: What was decided, and is this final or a recommendation?
+The rule: generate the receipt from the authoritative decision event and verified public evidence, not from the model’s account of its own reasoning. A receipt can explain a decision without proving that a separate booking action happened.
 
-Reason: What information and rules actually mattered? If the reason is not known, say so.
+What the system knows → what it can say:
+- Recommendation only → “The agent recommends the waiting list. No final decision has been recorded.”
+- Final recorded waitlist decision → “Your request was put on the waiting list.” This does not imply a seat was reserved.
+- Verified availability check → “No seats were available at the time of the check.” This is not a finding of ineligibility.
+- Missing reason → say the verified reason is unavailable. Missing verified review route → do not invent one.
 
-Uncertainty: What was missing or could change the decision?
+Copyable receipt: Decision and status | Verified reason | Remaining uncertainty | Verified review owner, channel and deadline if provided | Stable public reference and time.
+Filled W-104: Final waitlist decision | No seats at the check | A seat may open later | Ask the fictional workshop coordinator through the booking help desk, quote W-104-DEC-01 | Recorded 4 December 2026, 10:00 CET.
 
-Review: Who can reconsider it, how can the person contact them, and is there a deadline?
+Try it: Python 3.10+, standard library only. Run “python3 decision_receipt.py” then “python3 -m unittest -v test_decision_receipt”. The demo prints JSON with reference W-104-DEC-01 and status final. The five tests cover, among other things, an unmapped reason, a missing review route, and a recommendation that must stay a recommendation. The program does not check whether the outcome has really been recorded outside the supplied input, whether the contact is reachable, or whether the reference is anonymous or unique. An unrecognized uncertainty code is omitted. In production, review omissions, bind status to the system of record and keep the restricted evidence separate from the participant’s copy. If the decision changes, issue a new receipt rather than rewriting the old one.
 
-Reference: When was the decision made, and what reference can the person quote?
+Primary basis: NIST AI RMF Core, https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ (documentation and oversight principles, not a certificate of compliance).
+- [Existing illustrated article](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-decision-receipt-for-ai-agents)
+- [Python source](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1/decision_receipt.py)
+- [Tests](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1/test_decision_receipt.py)
+- [Instructions](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/examples/decision-receipt/v1/README.md)
+- [Standalone ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_24a5532a3849465db54c2f8a99157482.zip)
 
-## Example
+## Where this fits in the collection
+Permission asks whether we may act. Unknown Outcome asks whether an attempted action happened. Decision Receipt explains the recorded decision. Handoff transfers an unresolved decision. Recovery corrects an established effect.
+- [An Action Permission Card for AI Agents](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/an-action-permission-card-for-ai-agents) · [A Human Handoff Brief for AI Agents](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-human-handoff-brief-for-ai-agents) · [A Recovery Card for AI Agents](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-recovery-card-for-ai-agents) · [The Agent Has No Reply. Did It Book the Seat?](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/the-agent-has-no-reply-did-it-book-the-seat)
 
-“Your request to change a workshop date was put on the waiting list. No seats were available when we checked this morning. Availability may change. If the date is wrong or you need another option, contact the workshop team and quote W-104. A person can review your request.”
-
-## Check before shipping
-
-Can the person tell what happened, correct a mistaken input and reach someone who can reconsider the decision? Do not expose private information, make up a reason or promise a review channel that does not exist.
-
-## Reuse and attribution
-
-The Python source and tests are licensed under [AGPL-3.0-only](../LICENSE-AGPL-3.0.txt). The Creative Commons notice below applies to editorial material, not code.
-
-The text and template are available under [Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). You may reuse and adapt them, including commercially, with attribution. If you share an adaptation, use the same licence and indicate what you changed.
-
-Suggested credit: “A Decision Receipt for AI Agents”, by Jacques-Louis Kreiss / Agentic Innovation Studio, originally published on The Rebel Marketer. Link back to this page.
-
-[Original publication on The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer/post/a-decision-receipt-for-ai-agents)
-
-[The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer) · [Licence notice](../LICENSE.md)
+**Reuse.** Editorial text, non-software template and designated illustration: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Attribute Jacques-Louis Kreiss / Agentic Innovation Studio / The Rebel Marketer and indicate changes. Python and tests: [AGPL-3.0-only](https://github.com/jlkreiss/trm-agentic-innovation-studio-public/blob/main/LICENSE-AGPL-3.0.txt).
