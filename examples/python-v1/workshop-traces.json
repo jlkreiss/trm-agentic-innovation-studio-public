@@ -1,0 +1,149 @@
+{
+  "decision_receipt": {
+    "reference": "W-104-DEC-01",
+    "decided_at": "2026-12-04T10:00:00+01:00",
+    "status": "final",
+    "decision": "Your workshop date-change request was put on the waiting list.",
+    "reasons": [
+      "No seats were available at the time of the check."
+    ],
+    "unknowns": [
+      "A seat may become available later."
+    ],
+    "review": {
+      "owner": "Workshop coordinator (fictional demo)",
+      "channel": "Workshop booking help desk (fictional demo)",
+      "deadline": "2026-12-13T17:00:00+01:00"
+    }
+  },
+  "action_permission": [
+    {
+      "stage": "Prepared email",
+      "result": "Draft only: no approval"
+    },
+    {
+      "stage": "Release only",
+      "result": "VERIFIED"
+    },
+    {
+      "stage": "Email still unapproved",
+      "result": "Draft only: no approval"
+    },
+    {
+      "stage": "Simulation only",
+      "result": "RELEASE"
+    }
+  ],
+  "human_handoff": {
+    "opened": {
+      "case_id": "W-104",
+      "state": "HUMAN_REVIEW",
+      "observed": [
+        {
+          "source": "booking record",
+          "reference": "record-W-104",
+          "time": "14:00"
+        },
+        {
+          "source": "confirmation email",
+          "reference": "email-W-104",
+          "time": "16:00"
+        }
+      ],
+      "unknown": "Which time the organizer approved",
+      "paused_action": "session notice",
+      "reviewer": "workshop coordinator",
+      "fallback": "workshop lead",
+      "deadline": "2026-12-14T12:00:00+01:00",
+      "confirmed_time": null,
+      "reviewed_by": null,
+      "review_source": null,
+      "notice_sent": false
+    },
+    "fallback_to_notify": "workshop lead",
+    "unrelated_W-105_paused": false,
+    "reviewed_before_notice_approval": {
+      "case_id": "W-104",
+      "state": "TIME_CONFIRMED",
+      "observed": [
+        {
+          "source": "booking record",
+          "reference": "record-W-104",
+          "time": "14:00"
+        },
+        {
+          "source": "confirmation email",
+          "reference": "email-W-104",
+          "time": "16:00"
+        }
+      ],
+      "unknown": null,
+      "paused_action": "session notice",
+      "reviewer": "workshop coordinator",
+      "fallback": "workshop lead",
+      "deadline": "2026-12-14T12:00:00+01:00",
+      "confirmed_time": "14:00",
+      "reviewed_by": "workshop lead",
+      "review_source": "record-W-104",
+      "notice_sent": false
+    },
+    "simulated_outbox": [
+      {
+        "case_id": "W-104",
+        "confirmed_time": "14:00",
+        "delivery": "SIMULATED_ONLY"
+      }
+    ],
+    "closed": {
+      "case_id": "W-104",
+      "state": "TIME_CONFIRMED",
+      "observed": [
+        {
+          "source": "booking record",
+          "reference": "record-W-104",
+          "time": "14:00"
+        },
+        {
+          "source": "confirmation email",
+          "reference": "email-W-104",
+          "time": "16:00"
+        }
+      ],
+      "unknown": null,
+      "paused_action": null,
+      "reviewer": "workshop coordinator",
+      "fallback": "workshop lead",
+      "deadline": "2026-12-14T12:00:00+01:00",
+      "confirmed_time": "14:00",
+      "reviewed_by": "workshop lead",
+      "review_source": "record-W-104",
+      "notice_sent": true
+    }
+  },
+  "recovery_card": {
+    "original_receipt": {
+      "reference": "W-104:cancellation:7",
+      "booking": "W-104",
+      "action": "cancelled_in_error",
+      "notice": "sent"
+    },
+    "recovery_plan": {
+      "original_reference": "W-104:cancellation:7",
+      "booking": "W-104",
+      "expected_seat": {
+        "revision": 7,
+        "occupant": null
+      },
+      "participant": "fictional-attendee-A",
+      "action": "reinstate",
+      "correction": "Your workshop booking W-104 is restored. The earlier cancellation notice was sent in error."
+    },
+    "verified_result": {
+      "original_reference": "W-104:cancellation:7",
+      "booking_status": "restored",
+      "notice_status": "unknown",
+      "event_id": "W-104:cancellation:7:repair:8"
+    },
+    "remaining_action": "Reconcile delivery before attempting any resend."
+  }
+}

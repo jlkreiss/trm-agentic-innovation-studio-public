@@ -1,5 +1,7 @@
 # An Action Permission Card for AI Agents
 
+[Download the Python kit (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1fd6fb7fdf3e4f0d9ea91e1e728be0dc.zip) · [Source and tests](../examples/python-v1/action_permission.py) · [Run instructions](../examples/python-v1/README.md)
+
 A workshop coordinator asks an agent to prepare a notice about releasing a reserved seat. The agent drafts the notice. It does not release the seat or send the message. Before either step, it shows the precise booking, the recipient and what cannot be undone. Only an explicit yes to that exact action lets it proceed.
 
 ![An envelope and a workshop ticket wait before a violet line, with an empty seat beyond it.](https://static.wixstatic.com/media/ff6583_bde9f557cde846b780c4e23856ea02fd~mv2.png)
