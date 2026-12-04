@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Run: python -m unittest -v test_decision_receipt."""
 import json
 import unittest

@@ -1,6 +1,6 @@
 # A Decision Receipt for AI Agents
 
-[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_906e7c8a9733411fb9e233f41d801dfb.zip) · [Read the full Python source](../examples/decision-receipt/v1/decision_receipt.py) · [Read the tests](../examples/decision-receipt/v1/test_decision_receipt.py) · [Run instructions](../examples/decision-receipt/v1/README.md)
+[Download this card (ZIP, v1.1)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_24a5532a3849465db54c2f8a99157482.zip) · [Read the full Python source](../examples/decision-receipt/v1/decision_receipt.py) · [Read the tests](../examples/decision-receipt/v1/test_decision_receipt.py) · [Run instructions](../examples/decision-receipt/v1/README.md)
 
 ```sh
 python decision_receipt.py
@@ -30,6 +30,8 @@ Reference: When was the decision made, and what reference can the person quote?
 Can the person tell what happened, correct a mistaken input and reach someone who can reconsider the decision? Do not expose private information, make up a reason or promise a review channel that does not exist.
 
 ## Reuse and attribution
+
+The Python source and tests are licensed under [AGPL-3.0-only](../LICENSE-AGPL-3.0.txt). The Creative Commons notice below applies to editorial material, not code.
 
 The text and template are available under [Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). You may reuse and adapt them, including commercially, with attribution. If you share an adaptation, use the same licence and indicate what you changed.
 

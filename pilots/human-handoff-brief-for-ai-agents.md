@@ -1,6 +1,6 @@
 # A Human Handoff Brief for AI Agents
 
-[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_28e5ed92667e4f0881b8a1dc133aa058.zip) · [Read the full Python source](../examples/human-handoff/v1/human_handoff.py) · [Read the tests](../examples/human-handoff/v1/test_human_handoff.py) · [Run instructions](../examples/human-handoff/v1/README.md)
+[Download this card (ZIP, v1.1)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1be4af483e5f4683b533e454b10fa09b.zip) · [Read the full Python source](../examples/human-handoff/v1/human_handoff.py) · [Read the tests](../examples/human-handoff/v1/test_human_handoff.py) · [Run instructions](../examples/human-handoff/v1/README.md)
 
 ```sh
 python human_handoff.py
@@ -30,6 +30,8 @@ Closure: How will the person affected learn the outcome? What must happen before
 Can the reviewer continue without asking the person to start over? Does the brief distinguish conflicting records from facts, and avoid sending unrelated personal data?
 
 ## Reuse and attribution
+
+The Python source and tests are licensed under [AGPL-3.0-only](../LICENSE-AGPL-3.0.txt). The Creative Commons notice below applies to editorial material, not code.
 
 The text, template and original illustration are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit Jacques-Louis Kreiss / Agentic Innovation Studio, link to the original and indicate any changes.
 

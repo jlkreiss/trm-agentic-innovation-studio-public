@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Executable checks for the Recovery Card example."""
 
 from dataclasses import replace

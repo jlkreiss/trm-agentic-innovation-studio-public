@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """One-shot approval for an exact, fictional workshop action; no real side effects."""
 
 from dataclasses import dataclass

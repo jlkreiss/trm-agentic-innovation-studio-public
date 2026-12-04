@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Recovery Card reference demo: Python 3.10+, simulated records and mail only."""
 
 from __future__ import annotations

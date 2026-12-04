@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Runnable human-handoff pattern using fictional bookings; no external effects."""
 from __future__ import annotations
 

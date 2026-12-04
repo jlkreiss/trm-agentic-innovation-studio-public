@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Public-facing decision receipts. Run: python decision_receipt.py.
 
 The workshop, dates, and receipt below are fictional. No account or network

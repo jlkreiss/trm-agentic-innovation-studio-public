@@ -13,3 +13,5 @@ A card is ready to publish when a reader can **understand it, run it, observe it
 | Review | A second reader reproduces the example from the public artifact. The article separates simulation, verified behavior, and requirements for live deployment. |
 
 For a changed publication, retest the download, source and commands together. Do not silently replace an older version with a new one whose results differ. On Wix, retain the text and illustration when adding a download. In the public GitHub repository, link to each card from the collection index.
+
+**Licence split:** Python source and tests use AGPL-3.0-only and include the full GNU licence text. Editorial text, non-code templates and designated original illustrations use CC BY-SA 4.0.

@@ -1,6 +1,6 @@
 # A Recovery Card for AI Agents
 
-[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1529fddb8b7f4a95a8c91e7dc2338ded.zip) · [Read the full Python source](../examples/recovery-card/v1/recovery_card.py) · [Read the tests](../examples/recovery-card/v1/test_recovery_card.py) · [Run instructions](../examples/recovery-card/v1/README.md)
+[Download this card (ZIP, v1.1)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_3923cf86964b42bb9181a6dac6f337dd.zip) · [Read the full Python source](../examples/recovery-card/v1/recovery_card.py) · [Read the tests](../examples/recovery-card/v1/test_recovery_card.py) · [Run instructions](../examples/recovery-card/v1/README.md)
 
 ```sh
 python recovery_card.py
@@ -30,6 +30,8 @@ Closeout: Verify the current state from the source, tell the affected person wha
 Can the person tell whether the problem was actually fixed? Test both cases: the original seat is still free, and it has already been taken.
 
 ## Reuse and attribution
+
+The Python source and tests are licensed under [AGPL-3.0-only](../LICENSE-AGPL-3.0.txt). The Creative Commons notice below applies to editorial material, not code.
 
 The text, template and original illustration are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit Jacques-Louis Kreiss / Agentic Innovation Studio, link to the original and indicate any changes.
 

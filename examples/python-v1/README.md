@@ -1,3 +1,3 @@
-# Earlier combined reference archive
+# Archived combined example
 
-The active collection now ships and documents each example separately. Use the [collection index](../../README.md) to choose one card and its standalone source, tests and ZIP.
+This folder is retained as a historical version and is not the current distribution. See the [collection index](../../README.md) for standalone v1.1 ZIPs and the current licence notices. Earlier distributions are not relicensed retroactively.

@@ -12,15 +12,18 @@ An independent project exploring practical methods for AI agents. This public re
 
 ## Run any card on its own
 
-- [A Decision Receipt for AI Agents](pilots/decision-receipt-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_906e7c8a9733411fb9e233f41d801dfb.zip) · [Python source](examples/decision-receipt/v1/decision_receipt.py) · [Tests](examples/decision-receipt/v1/test_decision_receipt.py)
-- [An Action Permission Card for AI Agents](pilots/action-permission-card-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_b0038d2009d644e1b0b432e1fe964515.zip) · [Python source](examples/action-permission/v1/action_permission.py) · [Tests](examples/action-permission/v1/test_action_permission.py)
-- [A Human Handoff Brief for AI Agents](pilots/human-handoff-brief-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_28e5ed92667e4f0881b8a1dc133aa058.zip) · [Python source](examples/human-handoff/v1/human_handoff.py) · [Tests](examples/human-handoff/v1/test_human_handoff.py)
-- [A Recovery Card for AI Agents](pilots/recovery-card-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1529fddb8b7f4a95a8c91e7dc2338ded.zip) · [Python source](examples/recovery-card/v1/recovery_card.py) · [Tests](examples/recovery-card/v1/test_recovery_card.py)
+- [A Decision Receipt for AI Agents](pilots/decision-receipt-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_24a5532a3849465db54c2f8a99157482.zip) · [Python source](examples/decision-receipt/v1/decision_receipt.py) · [Tests](examples/decision-receipt/v1/test_decision_receipt.py)
+- [An Action Permission Card for AI Agents](pilots/action-permission-card-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_d07d9dabb7b84f94b6328b622343ebc4.zip) · [Python source](examples/action-permission/v1/action_permission.py) · [Tests](examples/action-permission/v1/test_action_permission.py)
+- [A Human Handoff Brief for AI Agents](pilots/human-handoff-brief-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_1be4af483e5f4683b533e454b10fa09b.zip) · [Python source](examples/human-handoff/v1/human_handoff.py) · [Tests](examples/human-handoff/v1/test_human_handoff.py)
+- [A Recovery Card for AI Agents](pilots/recovery-card-for-ai-agents.md) · [ZIP](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_3923cf86964b42bb9181a6dac6f337dd.zip) · [Python source](examples/recovery-card/v1/recovery_card.py) · [Tests](examples/recovery-card/v1/test_recovery_card.py)
 
 Each download contains that card’s source, tests, sample output and instructions. See the [publication standard](PUBLICATION-STANDARD.md).
 
 ## Reuse
 
-The published pilot texts, templates, original illustrations and Python reference examples are available under [CC BY-SA 4.0](LICENSE.md). Keep the author credit, link to the original and indicate your changes when sharing an adaptation.
+- Python source files and tests: [GNU Affero General Public License, version 3 only (AGPL-3.0-only)](LICENSE-AGPL-3.0.txt).
+- Editorial texts, non-code templates and designated original illustrations: [CC BY-SA 4.0](LICENSE.md).
+
+The linked v1.1 archives update licensing notices only. Earlier distributions are not relicensed retroactively.
 
 [The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer)

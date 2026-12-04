@@ -1,6 +1,6 @@
 # An Action Permission Card for AI Agents
 
-[Download this card (ZIP)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_b0038d2009d644e1b0b432e1fe964515.zip) · [Read the full Python source](../examples/action-permission/v1/action_permission.py) · [Read the tests](../examples/action-permission/v1/test_action_permission.py) · [Run instructions](../examples/action-permission/v1/README.md)
+[Download this card (ZIP, v1.1)](https://8a7ee474-fbbd-47c5-98e1-612cc2700a8f.usrfiles.com/archives/ff6583_d07d9dabb7b84f94b6328b622343ebc4.zip) · [Read the full Python source](../examples/action-permission/v1/action_permission.py) · [Read the tests](../examples/action-permission/v1/test_action_permission.py) · [Run instructions](../examples/action-permission/v1/README.md)
 
 ```sh
 python action_permission.py
@@ -34,6 +34,8 @@ Default: If approval is missing, expired, or the target or terms change, stop an
 Could the approver detect a wrong booking or recipient before saying yes? If the draft, recipient, or consequence changes after approval, does execution stop?
 
 ## Reuse and attribution
+
+The Python source and tests are licensed under [AGPL-3.0-only](../LICENSE-AGPL-3.0.txt). The Creative Commons notice below applies to editorial material, not code.
 
 The text, template and original illustration are available under [Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). Credit Jacques-Louis Kreiss / Agentic Innovation Studio, link to the original, and indicate any changes.
 

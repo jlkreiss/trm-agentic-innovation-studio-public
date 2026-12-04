@@ -15,4 +15,6 @@ If your Python 3 executable is named `python3`, use that command instead. The de
 ## Adapt
 Use synthetic or redacted records for local validation. These examples simulate the workflow in memory. Before connecting a live service, authenticate reviewers outside the model, enforce durable access and audit records, and reconcile uncertain side effects. These examples establish no production, legal or compliance guarantee.
 
-Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Jacques-Louis Kreiss / Agentic Innovation Studio.
+## Licences
+
+Python source and tests: **AGPL-3.0-only**. Editorial material: **CC BY-SA 4.0**. See [LICENCES.md](../../../LICENSE.md). Release 1.1 changes licence notices only.
