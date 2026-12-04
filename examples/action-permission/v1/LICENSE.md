@@ -1,8 +1,3 @@
-# Creative Commons Attribution–ShareAlike 4.0 International
+# Licences
 
-Attribute the material to Jacques-Louis Kreiss / Agentic Innovation Studio. The material in this reference kit is provided under CC BY-SA 4.0:
-
-https://creativecommons.org/licenses/by-sa/4.0/
-https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
-
-Source: https://github.com/jlkreiss/trm-agentic-innovation-studio-public
+Python source and automated tests in this folder: [AGPL-3.0-only](../../../LICENSE-AGPL-3.0.txt). Documentation: [CC BY-SA 4.0](../../../LICENSE.md). These are current notices; they do not revoke earlier grants.
